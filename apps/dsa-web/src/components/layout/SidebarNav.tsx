@@ -102,14 +102,18 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({ collapsed = false, onNav
       >
         <div
           className={cn(
-            'flex items-center justify-center bg-primary-gradient text-[hsl(var(--primary-foreground))] shadow-[0_12px_28px_var(--nav-brand-shadow)]',
-            isRail ? 'h-9 w-9 rounded-[1rem]' : 'h-10 w-10 rounded-2xl'
+            'flex items-center justify-center overflow-hidden rounded-2xl border border-primary/20 bg-slate-950/80 shadow-[0_12px_28px_var(--nav-brand-shadow)]',
+            isRail ? 'h-9 w-9' : 'h-10 w-10'
           )}
         >
-          <BarChart3 className={cn(isRail ? 'h-[19px] w-[19px]' : 'h-5 w-5')} />
+          <img
+            src="/brand/claritystock-icon.png"
+            alt="澄析智投 Logo"
+            className={cn(isRail ? 'h-8 w-8' : 'h-9 w-9', 'object-contain')}
+          />
         </div>
         {!collapsed ? (
-          <p className={cn('min-w-0 truncate font-semibold text-foreground', isRail ? 'text-[0.95rem] leading-none' : 'text-sm')}>DSA</p>
+          <p className={cn('min-w-0 truncate font-semibold tracking-tight text-foreground', isRail ? 'text-[0.9rem] leading-none' : 'text-sm')}>澄析智投</p>
         ) : null}
       </div>
 

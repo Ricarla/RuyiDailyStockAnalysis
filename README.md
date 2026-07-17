@@ -1,6 +1,12 @@
 <div align="center">
 
-# 📈 股票智能分析系统
+# 澄析智投 · ClarityStock
+
+<img src="./apps/dsa-web/public/brand/claritystock-icon.png" alt="澄析智投 Logo" width="128" />
+
+> 面向多市场的 AI 股票研究工作台：让数据、风险线索与观点更清晰。
+
+本仓库是基于 [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 的课程实践衍生版本，遵循原项目 MIT License。核心分析流程保持兼容，本版本主要完成独立品牌、Logo/Icon 与 Web 视觉体验改造。
 
 [![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/daily_stock_analysis?style=social)](https://github.com/ZhuLinsen/daily_stock_analysis/stargazers)
 [![CI](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml)

@@ -88,3 +88,8 @@ static/
 /apps/dsa-desktop/dist/
 /apps/dsa-desktop/node_modules/
 docs/specs/
+
+# Local image-generation intermediates (final brand assets are kept)
+apps/dsa-web/public/brand/claritystock-logo-source.png
+apps/dsa-web/public/brand/claritystock-logo.png
+docs/screenshots/01-query-600519.png

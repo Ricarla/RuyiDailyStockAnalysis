@@ -1282,6 +1282,17 @@ const HomePage: React.FC = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
               </button>
+              <div className="hidden flex-shrink-0 items-center gap-2 rounded-2xl border border-primary/20 bg-card/70 px-2.5 py-1.5 shadow-sm backdrop-blur md:flex">
+                <img
+                  src="/brand/claritystock-icon.png"
+                  alt="澄析智投"
+                  className="h-7 w-7 object-contain"
+                />
+                <div className="leading-tight">
+                  <p className="text-xs font-semibold tracking-wide text-foreground">澄析智投</p>
+                  <p className="text-[9px] uppercase tracking-[0.16em] text-muted-text">ClarityStock</p>
+                </div>
+              </div>
               <div className="relative min-w-0 flex-1">
                 <StockAutocomplete
                   value={query}
